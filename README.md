@@ -56,6 +56,4 @@ The modular design separates concerns:
 
 This separation means you can iterate on strategies without touching the infrastructure.
 
-## Author
 
-**Nebiyu Gemedu** — AI Developer | [GitHub](https://github.com/Nebiyu-6249)
