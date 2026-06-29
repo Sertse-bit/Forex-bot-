@@ -30,23 +30,6 @@ Strategy Definition → Backtesting → Evaluation → Live Deployment
 
 ## Setup
 
-1. Clone the repository:
-```bash
-git clone https://github.com/Nebiyu-6249/Forex-bot.git
-cd Forex-bot
-```
-
-2. Install dependencies:
-```bash
-pip install -r requirements.txt
-```
-
-3. Install and configure MetaTrader 5
-
-4. Create your strategy file following the plug-in template
-
-5. Run backtesting or deploy live
-
 ## Architecture
 
 The modular design separates concerns:
